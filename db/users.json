@@ -425,8 +425,21 @@
       "banReason": "",
       "createdAt": "2026-11-27T09:14:53.029Z",
       "updatedAt": "2026-11-27T09:14:53.029Z"
+    },
+    {
+      "id": "u_mx2xo2b9d4x9",
+      "user": "subur",
+      "email": "ocihsukaesih1230@gmail.com",
+      "pass": "suburaja123",
+      "ref": "",
+      "refCode": "",
+      "role": "user",
+      "banned": false,
+      "banReason": "",
+      "createdAt": "2026-11-30T07:15:12.772Z",
+      "updatedAt": "2026-11-30T07:15:12.772Z"
     }
   ],
-  "updatedAt": "2026-11-27T09:14:53.029Z",
+  "updatedAt": "2026-11-30T07:15:12.772Z",
   "_action": "created"
 }

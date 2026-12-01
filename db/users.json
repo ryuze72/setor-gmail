@@ -438,8 +438,21 @@
       "banReason": "",
       "createdAt": "2026-11-30T07:15:12.772Z",
       "updatedAt": "2026-11-30T07:15:12.772Z"
+    },
+    {
+      "id": "u_mx43pgrlh2be",
+      "user": "yanz1212",
+      "email": "togarinfinix@gmail.com",
+      "pass": "Ryan123456789asd",
+      "ref": "",
+      "refCode": "",
+      "role": "user",
+      "banned": false,
+      "banReason": "",
+      "createdAt": "2026-12-01T02:52:01.148Z",
+      "updatedAt": "2026-12-01T02:52:01.148Z"
     }
   ],
-  "updatedAt": "2026-11-30T07:15:12.772Z",
+  "updatedAt": "2026-12-01T02:52:01.148Z",
   "_action": "created"
 }

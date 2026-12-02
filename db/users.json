@@ -464,8 +464,21 @@
       "banReason": "",
       "createdAt": "2026-12-01T09:59:03.741Z",
       "updatedAt": "2026-12-01T09:59:03.741Z"
+    },
+    {
+      "id": "u_mx5tstskubun",
+      "user": "radit pelupa",
+      "email": "s94720646@gmail.com",
+      "pass": "radit123",
+      "ref": "",
+      "refCode": "",
+      "role": "user",
+      "banned": false,
+      "banReason": "",
+      "createdAt": "2026-12-02T07:50:13.368Z",
+      "updatedAt": "2026-12-02T07:50:13.368Z"
     }
   ],
-  "updatedAt": "2026-12-01T09:59:03.741Z",
+  "updatedAt": "2026-12-02T07:50:13.368Z",
   "_action": "created"
 }

@@ -490,8 +490,21 @@
       "banReason": "",
       "createdAt": "2026-12-05T06:36:23.338Z",
       "updatedAt": "2026-12-05T06:36:23.338Z"
+    },
+    {
+      "id": "u_mxgfem3z5n9f",
+      "user": "ace",
+      "email": "taeozhen@gmail.com",
+      "pass": "3Jz3ZjsXWrymckj",
+      "ref": "",
+      "refCode": "",
+      "role": "user",
+      "banned": false,
+      "banReason": "",
+      "createdAt": "2026-12-09T17:52:43.711Z",
+      "updatedAt": "2026-12-09T17:52:43.711Z"
     }
   ],
-  "updatedAt": "2026-12-09T12:24:03.357Z",
-  "_action": "updated"
+  "updatedAt": "2026-12-09T17:52:43.711Z",
+  "_action": "created"
 }

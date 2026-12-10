@@ -516,8 +516,21 @@
       "banReason": "",
       "createdAt": "2026-12-10T04:11:34.391Z",
       "updatedAt": "2026-12-10T04:11:34.391Z"
+    },
+    {
+      "id": "u_mxi4etzrcb84",
+      "user": "dohc",
+      "email": "inidohc@gmail.com",
+      "pass": "brigez123",
+      "ref": "",
+      "refCode": "",
+      "role": "user",
+      "banned": false,
+      "banReason": "",
+      "createdAt": "2026-12-10T22:20:30.824Z",
+      "updatedAt": "2026-12-10T22:20:30.824Z"
     }
   ],
-  "updatedAt": "2026-12-10T04:11:34.391Z",
+  "updatedAt": "2026-12-10T22:20:30.824Z",
   "_action": "created"
 }

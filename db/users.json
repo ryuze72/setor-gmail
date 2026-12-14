@@ -529,8 +529,21 @@
       "banReason": "",
       "createdAt": "2026-12-10T22:20:30.824Z",
       "updatedAt": "2026-12-10T22:20:30.824Z"
+    },
+    {
+      "id": "u_mxmodjlmrtbv",
+      "user": "rey",
+      "email": "raynaldy714@gmail.com",
+      "pass": "reyaja123",
+      "ref": "",
+      "refCode": "",
+      "role": "user",
+      "banned": false,
+      "banReason": "",
+      "createdAt": "2026-12-14T02:50:29.363Z",
+      "updatedAt": "2026-12-14T02:50:29.363Z"
     }
   ],
-  "updatedAt": "2026-12-10T22:20:30.824Z",
+  "updatedAt": "2026-12-14T02:50:29.363Z",
   "_action": "created"
 }

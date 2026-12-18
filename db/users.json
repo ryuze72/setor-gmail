@@ -542,8 +542,21 @@
       "banReason": "",
       "createdAt": "2026-12-14T02:50:29.363Z",
       "updatedAt": "2026-12-14T02:50:29.363Z"
+    },
+    {
+      "id": "u_mxt2oaeru6j3",
+      "user": "yusup",
+      "email": "ysup9696@gmail.com",
+      "pass": "111111",
+      "ref": "",
+      "refCode": "",
+      "role": "user",
+      "banned": false,
+      "banReason": "",
+      "createdAt": "2026-12-18T14:17:23.356Z",
+      "updatedAt": "2026-12-18T14:17:23.356Z"
     }
   ],
-  "updatedAt": "2026-12-14T02:50:29.363Z",
+  "updatedAt": "2026-12-18T14:17:23.356Z",
   "_action": "created"
 }
